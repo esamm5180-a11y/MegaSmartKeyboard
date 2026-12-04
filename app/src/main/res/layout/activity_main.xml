@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="18dp"
+    android:background="#F1F5F9"
+    android:layoutDirection="rtl">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚡ كيبورد الشحن الذكي - ميجا للإلكترونيات"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        android:textColor="#1E40AF"
+        android:layout_marginBottom="14dp" />
+
+    <Button
+        android:id="@+id/btnEnableKb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. تفعيل الكيبورد من إعدادات الهاتف"
+        android:backgroundTint="#1E40AF"
+        android:textColor="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnSelectKb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. اختياره ككيبورد افتراضي"
+        android:backgroundTint="#2563EB"
+        android:textColor="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginBottom="14dp" />
+
+    <Button
+        android:id="@+id/btnImportJson"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📥 استيراد العملاء من ملف دليل العملاء (.json)"
+        android:backgroundTint="#10B981"
+        android:textColor="#FFFFFF"
+        android:padding="14dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="عدد العملاء المحفوظين في الكيبورد: 0"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#0F172A"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginBottom="14dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="إضافة عميل سريع يدوياً:"
+        android:textStyle="bold"
+        android:textColor="#475569"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/edtName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="اسم العميل (مثال: الحاج محمود)"
+        android:background="#FFFFFF"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/edtNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="رقم العميل (010xxxxxxxx)"
+        android:inputType="phone"
+        android:background="#FFFFFF"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnAddClient"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+ حفظ العميل في الكيبورد"
+        android:backgroundTint="#0F172A"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
